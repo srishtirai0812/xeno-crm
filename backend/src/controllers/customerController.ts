@@ -19,7 +19,7 @@ const offset = (pageNum - 1) * limitNum;    const allowedSort = ['name', 'email'
     const safeOrder = sortOrder === 'ASC' ? 'ASC' : 'DESC';
 
     let whereClause = 'WHERE 1=1';
-    const params: unknown[] = [];
+    const params: any[] = [];
 
     if (search) {
       whereClause += ' AND (name LIKE ? OR email LIKE ? OR phone LIKE ?)';

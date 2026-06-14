@@ -51,9 +51,7 @@ error
 
 );
 
-return
-
-'AI service temporarily unavailable';
+return 'AI service temporarily unavailable';
 
 }
 

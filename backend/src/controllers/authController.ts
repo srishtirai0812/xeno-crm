@@ -89,7 +89,7 @@ export const getMe = async (req: AuthRequest, res: Response): Promise<void> => {
   try {
     const [rows] = await mysqlPool.execute(
       'SELECT id, name, email, role, created_at FROM users WHERE id = ?',
-      [req.user?.id]
+      [req.user?.id ?? '']
     );
     const users = rows as unknown[];
     if (users.length === 0) {
