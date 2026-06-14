@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+dist/
+build/
+
+frontend/node_modules/
+backend/node_modules/
+
+coverage/
+
+*.log
+
+.DS_Store
+
+.vscode/
