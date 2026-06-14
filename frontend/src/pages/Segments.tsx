@@ -226,8 +226,17 @@ export default function Segments() {
   const [loading, setLoading] = useState(true);
   const [showCreate, setShowCreate] = useState(false);
   const [selectedSegment, setSelectedSegment] = useState<any>(null);
-  const [insightsLoading, setInsightsLoading] = useState(false);
+const [
 
+,
+
+setInsightsLoading
+
+]
+
+=
+
+useState(false);
   const fetch = useCallback(async () => {
     setLoading(true);
     try {
