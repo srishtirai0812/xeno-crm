@@ -202,7 +202,7 @@ export const launchCampaign = async (req: AuthRequest, res: Response): Promise<v
     if (campaign.segment_id && campaign.rules) {
       const rules: SegmentRules = typeof campaign.rules === 'string' ? JSON.parse(campaign.rules) : campaign.rules;
       const conditions: string[] = [];
-      const params: unknown[] = [];
+      const params: any[] = [];
       for (const cond of rules.conditions) {
         if (cond.operator === 'gt') { conditions.push(`${cond.field} > ?`); params.push(cond.value); }
         else if (cond.operator === 'lt') { conditions.push(`${cond.field} < ?`); params.push(cond.value); }

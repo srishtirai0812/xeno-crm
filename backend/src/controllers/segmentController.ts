@@ -16,9 +16,9 @@ export interface SegmentRules {
   conditions: SegmentRule[];
 }
 
-const buildSegmentQuery = (rules: SegmentRules): { whereClause: string; params: unknown[] } => {
+const buildSegmentQuery = (rules: SegmentRules): { whereClause: string; params: any[] } => {
   const conditions: string[] = [];
-  const params: unknown[] = [];
+  const params: any[] = [];
 
   for (const cond of rules.conditions) {
     const { field, operator, value } = cond;
