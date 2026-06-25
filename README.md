@@ -1,7 +1,5 @@
 # Xeno CRM — AI-Native Customer Engagement Platform
 
-> Built for the Xeno SDE Internship Assignment · June 2026
-
 A full-stack CRM application inspired by Xeno's own product — helping retail brands manage customers, build smart audience segments, run multi-channel campaigns, and leverage AI to drive engagement. Includes polished UI enhancements such as dark mode support, hover interactions, and an animated login experience.
 
 ---
